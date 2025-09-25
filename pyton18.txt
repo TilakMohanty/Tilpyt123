@@ -1,0 +1,26 @@
+#12
+import array
+nums=array.array('i',[1,2,3])
+nums.append(4)
+print(nums)
+
+#13
+import array
+nums=array.array('i',[1,2,3])
+nums.insert(1,10)
+print(nums)
+
+
+#14
+import array
+nums=array.array('i',[1,2,3])
+nums.remove(10)
+print(nums)
+
+
+
+#15
+import array
+nums=array.array('i',[1,2,3])
+del nums [0]
+print(nums)
